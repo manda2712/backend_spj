@@ -35,7 +35,7 @@ async function loginUsers (username, password) {
     {
       id: users.id,
       username: users.username,
-      role_user: users.role_user
+      role: users.role
     },
     process.env.JWT_SECRET,
     { expiresIn: '1d' }

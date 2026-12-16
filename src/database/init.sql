@@ -1,14 +1,14 @@
--- CREATE TYPE role_user AS ENUM ('admin', 'user');
--- CREATE TABLE IF NOT EXISTS users (
---     id SERIAL PRIMARY KEY,
---     nama VARCHAR(100) NOT NULL,
---     username VARCHAR(150) NOT NULL UNIQUE,
---     jabatan VARCHAR(150) NOT NULL,
---     password TEXT NOT NULL,
---     role role_user NOT NULL DEFAULT 'user',
---     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
---     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
--- );
+CREATE TYPE role_user AS ENUM ('admin', 'user');
+CREATE TABLE IF NOT EXISTS users (
+    id SERIAL PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    username VARCHAR(150) NOT NULL UNIQUE,
+    jabatan VARCHAR(150) NOT NULL,
+    password TEXT NOT NULL,
+    role role_user NOT NULL DEFAULT 'user',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
 
 
 CREATE TABLE IF NOT EXISTS spj (
