@@ -14,11 +14,7 @@ async function insertUsers (users) {
     username,
     jabatan,
     password: hashedPassword,
-<<<<<<< HEAD
     role
-=======
-    removeEventListener
->>>>>>> 487e3ee04e8406b8943994f25ccfb51354f4542b
   })
   return newUser
 }
