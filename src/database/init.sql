@@ -1,11 +1,11 @@
-CREATE TYPE role_user AS ENUM ('admin', 'user');
+CREATE TYPE role_user AS ENUM ('admin', 'pegawai', 'keuangan');
 CREATE TABLE IF NOT EXISTS users (
     id SERIAL PRIMARY KEY,
     nama VARCHAR(100) NOT NULL,
     username VARCHAR(150) NOT NULL UNIQUE,
     jabatan VARCHAR(150) NOT NULL,
     password TEXT NOT NULL,
-    role role_user NOT NULL DEFAULT 'user',
+    role role_user NOT NULL,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );

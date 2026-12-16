@@ -3,9 +3,9 @@ import bcrypt from 'bcrypt'
 import jwt from 'jsonwebtoken'
 
 async function insertUsers (users) {
-  const { nama, username, jabatan, password, role_user } = users
+  const { nama, username, jabatan, password, role } = users
 
-  if (!nama || !username || !jabatan || !password || !role_user) {
+  if (!nama || !username || !jabatan || !password || !role) {
     throw new Error('Semua data wajib diisi')
   }
   const hashedPassword = await bcrypt.hash(password, 10)
@@ -14,7 +14,7 @@ async function insertUsers (users) {
     username,
     jabatan,
     password: hashedPassword,
-    role_user
+    removeEventListener
   })
   return newUser
 }
